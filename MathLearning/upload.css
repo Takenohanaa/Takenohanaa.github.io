@@ -1,0 +1,107 @@
+/* ---------- 上传题目 ---------- */
+[hidden] {
+    display: none !important;
+}
+.upload-box {
+    padding: 36px 20px;
+    margin-top: 18px;
+    border: 2px dashed rgba(52, 208, 255, 0.35);
+    border-radius: 18px;
+    background: var(--surface);
+    text-align: center;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.upload-box.dragover {
+    border-color: var(--accent);
+    background: rgba(52, 208, 255, 0.08);
+}
+
+.upload-icon {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.upload-box p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.upload-pick {
+    display: inline-block;
+    margin: 0 4px;
+    color: var(--accent);
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.upload-pick input {
+    display: none;
+}
+
+.upload-hint {
+    margin-top: 12px !important;
+    font-size: 12.5px !important;
+}
+
+.upload-status {
+    margin-top: 14px;
+    font-size: 13.5px;
+    color: var(--muted);
+    min-height: 22px;
+}
+
+.upload-status.ok {
+    color: #86efac;
+}
+
+.upload-status.bad {
+    color: #fca5a5;
+}
+
+.upload-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 18px 0 6px;
+    flex-wrap: wrap;
+}
+
+.upload-summary {
+    margin: 18px 0 12px;
+    padding: 14px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    font-size: 13.5px;
+    color: var(--muted);
+}
+
+.upload-summary strong {
+    color: var(--accent);
+}
+
+.upload-preview-card {
+    margin-bottom: 12px;
+    box-shadow: none;
+}
+
+.upload-no-answer {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: rgba(251, 191, 36, 0.1);
+    color: #fcd34d;
+    font-size: 12.5px;
+}
+
+.upload-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+}
+
+.upload-pick.inline {
+    margin: 0;
+}

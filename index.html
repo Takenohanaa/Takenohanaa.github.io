@@ -27,25 +27,28 @@
 
         <div id="games" class="pages">
             <h1 class="title">🎮这里是takenohanaa的游戏页面🎮</h1>
+            <div class="cards" id="gamesCards" aria-label="游戏列表"></div>
         </div>
 
         <div id="apps" class="pages">
             <h1 class="title">💾这里是takenohanaa的应用页面💾</h1>
+            <div class="cards" id="appsCards" aria-label="应用列表"></div>
         </div>
 
         <div id="study" class="pages">
             <h1 class="title">📚这里是takenohanaa的学习页面📚</h1>
-            <div class="artical_grid">
-                <div class="artical_card">
-                    <div class="artical_card_tags">
-                        <span class="tag tag--mathe">数学</span>
-                    </div>
-                    <h3 class="artical_card_title"></h3>
-                    <div class="artical_card_meta">
-
-                    </div>
-                </div>
+            <div class="study-entry">
+                <a class="link-btn math-btn" href="MathLearning/index.html">📐 进入高数刷题网站</a>
             </div>
+            <div class="cards" id="studyCards" aria-label="学习列表"></div>
+        </div>
+
+        <div id="detail" class="pages">
+            <button type="button" id="detailBack" class="back-btn">← 返回列表</button>
+            <h1 class="title" id="detailTitle"></h1>
+            <p class="card-desc" id="detailDesc"></p>
+            <div class="card-meta" id="detailMeta"></div>
+            <div class="card-tags" id="detailTags"></div>
         </div>
 
         <div id="about" class="pages">

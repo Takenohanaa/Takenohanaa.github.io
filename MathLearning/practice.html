@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刷题 · 高数刷题</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="vendor/katex/katex.min.css">
+</head>
+<body data-page="practice">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">∫</span>
+                <span>高数刷题</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html">首页</a>
+                <a href="knowledge.html">按知识点</a>
+                <a href="types.html">按题型</a>
+                <a href="exam.html">模拟考试</a>
+                <a href="upload.html">上传题目</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="practice-wrap">
+        <div class="practice-title">
+            <a class="back-link" id="backLink" href="index.html">← 返回首页</a>
+            <h1 id="practiceTitle">刷题</h1>
+            <p id="practiceSub"></p>
+        </div>
+
+        <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+        <div class="progress-text" id="progressText"></div>
+
+        <div id="questionArea"></div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="vendor/katex/katex.min.js"></script>
+    <script src="vendor/katex/contrib/auto-render.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

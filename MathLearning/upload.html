@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上传题目练习 · 高数刷题</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="vendor/katex/katex.min.css">
+    <link rel="stylesheet" href="upload.css">
+</head>
+<body data-page="upload">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">∫</span>
+                <span>高数刷题</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html">首页</a>
+                <a href="knowledge.html">按知识点</a>
+                <a href="types.html">按题型</a>
+                <a href="exam.html">模拟考试</a>
+                <a href="upload.html" class="active">上传题目</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="practice-wrap">
+        <div class="practice-title">
+            <a class="back-link" href="index.html">← 返回首页</a>
+            <h1>上传题目并练习</h1>
+            <p>上传 Word（.docx）或文字型 PDF，自动识别题目并生成练习。文件只在当前浏览器本地解析，不会上传到服务器。</p>
+        </div>
+
+        <section id="uploadView">
+            <div class="upload-box" id="dropZone">
+                <div class="upload-icon">📄</div>
+                <p>把文件拖到这里，或 <label class="upload-pick">选择文件<input type="file" id="fileInput" accept=".docx,.pdf"></label></p>
+                <p class="upload-hint">支持 .docx（新版 Word）和文字型 .pdf；旧版 .doc 请先另存为 .docx；扫描版 PDF 需要 OCR，暂不支持。</p>
+            </div>
+            <div class="upload-status" id="uploadStatus"></div>
+            <div id="parseResult"></div>
+            <div class="upload-actions" id="uploadActions" hidden>
+                <button type="button" class="btn btn-primary" id="startCustomPractice">开始练习</button>
+                <button type="button" class="btn btn-ghost" id="clearUpload">清空重来</button>
+            </div>
+        </section>
+
+        <section id="practiceView" hidden>
+            <div class="practice-title">
+                <a class="back-link" href="upload.html">← 返回上传</a>
+                <h1 id="customTitle">上传题目练习</h1>
+                <p id="customSub"></p>
+            </div>
+            <div class="progress"><div class="progress-bar" id="customProgressBar"></div></div>
+            <div class="progress-text" id="customProgressText"></div>
+            <div id="customQuestionArea"></div>
+        </section>
+    </main>
+
+    <script src="vendor/katex/katex.min.js"></script>
+    <script src="vendor/katex/contrib/auto-render.min.js"></script>
+    <script src="vendor/mammoth/mammoth.browser.min.js"></script>
+    <script src="vendor/pdfjs/pdf.min.js"></script>
+    <script src="upload.js"></script>
+</body>
+</html>
