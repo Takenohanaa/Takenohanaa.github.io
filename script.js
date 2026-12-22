@@ -21,11 +21,7 @@ document.addEventListener('DOMContentLoaded', function() {
             { title: '应用名称 B', desc: '一句话简介这个应用（占位文本）。', meta: 'Android · 2025', tags: ['效率'] },
             { title: '应用名称 C', desc: '一句话简介这个应用（占位文本）。', meta: '网页 · 2024', tags: ['在线'] }
         ],
-        study: [
-            { title: '学习笔记 A', desc: '一句话简介这篇笔记（占位文本）。', meta: '数学 · 2026', tags: ['数学'] },
-            { title: '学习笔记 B', desc: '一句话简介这篇笔记（占位文本）。', meta: '编程 · 2025', tags: ['C++'] },
-            { title: '学习笔记 C', desc: '一句话简介这篇笔记（占位文本）。', meta: '语言 · 2024', tags: ['英语'] }
-        ]
+        study: []
     };
 
     // ---------- 卡片方法 Card ----------
