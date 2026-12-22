@@ -1,7 +1,7 @@
 "use strict";
 
 (function() {
-    var data = window.MATH_DATA;
+    var data = window.MATH_DATA || window.MATH_META;
 
     function $(id) {
         return document.getElementById(id);
@@ -124,7 +124,7 @@
         });
         setText("statChapters", chapters.length);
         setText("statPoints", points);
-        setText("statQuestions", data.questions.length);
+        setText("statQuestions", data.questions ? data.questions.length : (data.stats ? data.stats.questions : 0));
     }
 
     // ---------- 按知识点刷题 ----------
@@ -134,10 +134,15 @@
         var qByChapter = {};
         var qByPoint = {};
 
-        data.questions.forEach(function(q) {
-            qByChapter[q.chapter] = (qByChapter[q.chapter] || 0) + 1;
-            qByPoint[q.point] = (qByPoint[q.point] || 0) + 1;
-        });
+        if (data.questions) {
+            data.questions.forEach(function(q) {
+                qByChapter[q.chapter] = (qByChapter[q.chapter] || 0) + 1;
+                qByPoint[q.point] = (qByPoint[q.point] || 0) + 1;
+            });
+        } else if (data.stats) {
+            qByChapter = data.stats.byChapter || {};
+            qByPoint = data.stats.byPoint || {};
+        }
 
         var active = "all";
         var tabList = [{ id: "all", label: "全部" }].concat(data.books.map(function(book) {
@@ -205,9 +210,13 @@
             return;
         }
         var counts = {};
-        data.questions.forEach(function(q) {
-            counts[q.type] = (counts[q.type] || 0) + 1;
-        });
+        if (data.questions) {
+            data.questions.forEach(function(q) {
+                counts[q.type] = (counts[q.type] || 0) + 1;
+            });
+        } else if (data.stats) {
+            counts = data.stats.byType || {};
+        }
 
         el.innerHTML = data.types.map(function(t) {
             return '<a class="type-card" href="practice.html?type=' + t.id + '">' +

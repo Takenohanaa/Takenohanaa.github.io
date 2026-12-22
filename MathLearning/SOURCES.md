@@ -1,4 +1,4 @@
-﻿# 题库来源说明
+# 题库来源说明
 
 ## 开源题库
 
@@ -9,7 +9,9 @@
 - 许可证：MIT
 - 许可证全文：vendor/Mufumoca-math-LICENSE
 
-已按本项目题库格式转换（HTML/LaTeX → stem/options/nalysis，并映射到同济高数上下册章节），并通过 KaTeX 渲染校验与结构校验。
+已按本项目题库格式转换（HTML/LaTeX → stem/options/analysis，并映射到同济高数上下册章节），并通过 KaTeX 渲染校验与结构校验。
+
+其中部分计算型选择题去掉了选项，按原题答案与解析整理为填空题、大题或应用题，以增加题型多样性。
 
 ## 原有题目
 
